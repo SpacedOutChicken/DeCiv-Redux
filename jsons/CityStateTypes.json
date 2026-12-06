@@ -40,8 +40,8 @@
     },
     {
         "name": "Weapons",
-        "friendBonusUniques": ["Provides military units every ≈[20] turns"],
-        "allyBonusUniques": ["Provides military units every ≈[17] turns"],
+        "friendBonusUniques": ["Provides [{Military} {Land}] units every ≈[20] turns"],
+        "allyBonusUniques": ["Provides [{Military} {Land}] units every ≈[17] turns"],
         "color": [255, 0, 0]
     },
     {
